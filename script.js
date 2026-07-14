@@ -9,8 +9,8 @@
    https://github.com/anna-p/jens60 liegt, dann:
    GITHUB_USER = "anna-p" und GITHUB_REPO = "jens60"
    ===================================================================== */
-const GITHUB_USER = "DEIN-GITHUB-NAME";   // <-- EDIT
-const GITHUB_REPO = "DEIN-REPO-NAME";     // <-- EDIT
+const GITHUB_USER = Max1999-cell;   // <-- EDIT
+const GITHUB_REPO = jens60;     // <-- EDIT
 const FOTO_ORDNER = "fotos";              // Ordnername im Repo (so lassen)
 
 /* ---------- 1. Mobile Navigation ---------- */
