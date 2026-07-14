@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gästeliste – Jens 60 · Cilento</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-brand" href="index.html">Jens <span>60</span> · Cilento</a>
+    <button class="nav-toggle" aria-label="Menü öffnen" aria-expanded="false">☰</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Start</a></li>
+      <li><a href="anreise.html">Anreise</a></li>
+      <li><a href="reiseplan.html">Reiseplan</a></li>
+      <li><a href="karte.html">Karte &amp; Aktivitäten</a></li>
+      <li><a href="dos-donts.html">Do's &amp; Don'ts</a></li>
+      <li><a href="fotos.html">Fotos</a></li>
+      <li><a href="gaesteliste.html" class="active">Gästeliste</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="page-head">
+  <h1>Gästeliste</h1>
+  <p>Sag uns kurz, ob du dabei bist – dauert keine Minute.</p>
+</header>
+
+<main class="wrap">
+
+  <!-- =====================================================================
+       TODO – FORMULAR EINRICHTEN (einmalig, ca. 2 Minuten):
+       1. Kostenloses Konto auf https://formspree.io anlegen
+       2. Neues Formular erstellen → du bekommst eine ID wie "xabcdefg"
+       3. Unten in action="https://formspree.io/f/DEINE_FORM_ID"
+          das DEINE_FORM_ID durch deine echte ID ersetzen
+       Antworten landen dann in deinem Formspree-Postfach + per E-Mail.
+
+       ALTERNATIVE OHNE FORMSPREE: Google-Formular erstellen und hier
+       stattdessen einbetten (sieht aber nach Google aus, nicht nach uns):
+       <iframe src="https://docs.google.com/forms/d/e/DEINE-FORM-ID/viewform?embedded=true"
+               width="100%" height="900" frameborder="0">Wird geladen…</iframe>
+       ===================================================================== -->
+
+  <form class="form-card" action="https://formspree.io/f/DEINE_FORM_ID" method="POST">
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" required placeholder="Vor- und Nachname">
+
+    <label for="personen">Wie viele Personen kommen mit dir?</label>
+    <select id="personen" name="personen" required>
+      <option value="1">Nur ich</option>
+      <option value="2">2 Personen</option>
+      <option value="3">3 Personen</option>
+      <option value="4">4 Personen</option>
+      <option value="5+">5 oder mehr</option>
+    </select>
+
+    <label for="anreise">Wann kommst du an?</label>
+    <!-- EDIT: Sobald die Reisedaten feststehen, hier echte Tage eintragen -->
+    <select id="anreise" name="anreisetag" required>
+      <option value="tag1">Tag 1 (Anreisetag)</option>
+      <option value="tag2">Tag 2 (der große Tag)</option>
+      <option value="unsicher">Weiß ich noch nicht</option>
+    </select>
+
+    <label for="essen">Unverträglichkeiten / Essenswünsche</label>
+    <input type="text" id="essen" name="essen" placeholder="z. B. vegetarisch, glutenfrei – oder leer lassen">
+
+    <label for="nachricht">Nachricht (optional)</label>
+    <textarea id="nachricht" name="nachricht" rows="4" placeholder="Fragen, Anmerkungen, Geburtstagsideen …"></textarea>
+
+    <button class="btn" type="submit">Abschicken</button>
+  </form>
+
+  <div class="note" style="max-width:640px; margin-left:auto; margin-right:auto;">
+    <p class="hand">Psst:</p>
+    <p>Eure Antworten sieht nur das Orga-Team – das Geburtstagskind bleibt ahnungslos. 🤫</p>
+  </div>
+
+</main>
+
+<footer>
+  <span class="hand">Auguri, Jens!</span>
+  Mit Liebe gebaut von der Familie · Cilento 2026
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

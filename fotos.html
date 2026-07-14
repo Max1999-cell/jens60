@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fotos – Jens 60 · Cilento</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-brand" href="index.html">Jens <span>60</span> · Cilento</a>
+    <button class="nav-toggle" aria-label="Menü öffnen" aria-expanded="false">☰</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Start</a></li>
+      <li><a href="anreise.html">Anreise</a></li>
+      <li><a href="reiseplan.html">Reiseplan</a></li>
+      <li><a href="karte.html">Karte &amp; Aktivitäten</a></li>
+      <li><a href="dos-donts.html">Do's &amp; Don'ts</a></li>
+      <li><a href="fotos.html" class="active">Fotos</a></li>
+      <li><a href="gaesteliste.html">Gästeliste</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="page-head">
+  <h1>Fotos</h1>
+  <p>Unsere gemeinsame Galerie – vor, während und nach der Reise.</p>
+</header>
+
+<main class="wrap">
+
+  <div class="note">
+    <p class="hand">So lädst du Fotos hoch:</p>
+    <p>
+      Öffne unser GitHub-Repository → Ordner <strong>fotos</strong> →
+      <strong>„Add file" → „Upload files"</strong> → Bilder reinziehen → grünen
+      <strong>„Commit changes"</strong>-Knopf drücken. Fertig! Die Bilder erscheinen
+      hier automatisch (ggf. Seite neu laden).
+      <!-- EDIT: Hier den direkten Link zum fotos-Ordner eures Repos einfügen, z.B.
+           <a href="https://github.com/DEIN-NAME/DEIN-REPO/tree/main/fotos">Direkt zum Upload-Ordner</a> -->
+    </p>
+  </div>
+
+  <div id="gallery-status" class="gallery-status">Fotos werden geladen …</div>
+  <div id="gallery" class="gallery"></div>
+
+</main>
+
+<!-- Lightbox für Großansicht -->
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Foto-Großansicht">
+  <button class="lightbox-close" id="lightbox-close" aria-label="Schließen">×</button>
+  <img id="lightbox-img" src="" alt="Foto in Großansicht">
+</div>
+
+<footer>
+  <span class="hand">Auguri, Jens!</span>
+  Mit Liebe gebaut von der Familie · Cilento 2026
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

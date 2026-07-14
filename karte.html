@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Karte &amp; Aktivitäten – Jens 60 · Cilento</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-brand" href="index.html">Jens <span>60</span> · Cilento</a>
+    <button class="nav-toggle" aria-label="Menü öffnen" aria-expanded="false">☰</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Start</a></li>
+      <li><a href="anreise.html">Anreise</a></li>
+      <li><a href="reiseplan.html">Reiseplan</a></li>
+      <li><a href="karte.html" class="active">Karte &amp; Aktivitäten</a></li>
+      <li><a href="dos-donts.html">Do's &amp; Don'ts</a></li>
+      <li><a href="fotos.html">Fotos</a></li>
+      <li><a href="gaesteliste.html">Gästeliste</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="page-head">
+  <h1>Karte &amp; Aktivitäten</h1>
+  <p>Alles Sehenswerte rund um Santa Maria di Castellabate – anklicken für Details.</p>
+</header>
+
+<main class="wrap">
+
+  <div id="map" aria-label="Karte der Cilento-Küste mit Ausflugszielen"></div>
+
+  <section class="poi-list">
+    <h2 class="section-title"><span class="tile"></span>Die Highlights im Überblick</h2>
+    <div class="card-grid">
+      <div class="card">
+        <h3>🏰 Castellabate (Borgo Antico)</h3>
+        <p>Mittelalterliches Bergdorf mit dem Castello dell'Abate, verwinkelten Gassen und Panoramablick – an klaren Tagen bis Capri. Drehort des Films <em>Benvenuti al Sud</em>.</p>
+      </div>
+      <div class="card sea-card">
+        <h3>🌅 Santa Maria – Uferpromenade</h3>
+        <p>Porto delle Gatte (steinerne Fischerbögen), Palazzo Perrotti und der schönste Sonnenuntergang der Reise. Abends: Aperitivo-Pflicht.</p>
+      </div>
+      <div class="card sea-card">
+        <h3>🐟 San Marco di Castellabate</h3>
+        <p>Ruhiges Fischerdorf südlich von Santa Maria – hier kommt der Fisch morgens aus dem Boot und mittags auf den Teller.</p>
+      </div>
+      <div class="card olive-card">
+        <h3>🥾 Punta Licosa</h3>
+        <p>Leichte Küstenwanderung ab San Marco durch Pinien und Macchia bis zur Landspitze mit Leuchtturm-Inselchen – der Sage nach Heimat der Sirene Leukosia.</p>
+      </div>
+      <div class="card olive-card">
+        <h3>🤿 Ogliastro Marina</h3>
+        <p>Pinienwälder bis ans Wasser, klares Meer – top zum Schnorcheln und Tauchen. In der Gegend nisten sogar Meeresschildkröten.</p>
+      </div>
+      <div class="card">
+        <h3>🏛️ Paestum</h3>
+        <p>Drei der besterhaltenen griechischen Tempel der Welt (UNESCO-Welterbe), ca. 30 Min. Fahrt. Am schönsten am späten Nachmittag im goldenen Licht.</p>
+      </div>
+      <div class="card sea-card">
+        <h3>🏖️ Agropoli &amp; Trentova-Bucht</h3>
+        <p>Lebhaftes Küstenstädtchen mit Altstadt auf dem Felsen; von Santa Maria führt der Wanderweg <em>Sentiero dei Trezeni</em> zur Trentova-Bucht.</p>
+      </div>
+      <div class="card">
+        <h3>🏡 Agriturismo Sant'Andrea</h3>
+        <p>Unser Zuhause für das Wochenende – zwischen Olivenbäumen oberhalb der Küste. <!-- EDIT: Koordinaten des Agriturismo in script.js anpassen (Marker "basis") --></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <span class="hand">Auguri, Jens!</span>
+  Mit Liebe gebaut von der Familie · Cilento 2026
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
